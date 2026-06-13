@@ -1,5 +1,7 @@
 # EnviosRapidosGT.Api
 
+Enlace render: https://zero907-23-1166-analisisa2026final.onrender.com/swagger/index.html 
+
 API REST en C# para el control de paquetes de **Envíos Rápidos GT**.
 
 Esta versión queda solo como **API con Swagger**, sin frontend en `wwwroot`.

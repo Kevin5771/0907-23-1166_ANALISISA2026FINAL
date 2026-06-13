@@ -1,0 +1,91 @@
+prompt 1:
+
+EnviosRapidosGT.Api
+
+El proyecto debe ser una API REST en C# con ASP.NET Core, usando SQLite como base de datos, Entity Framework Core, arquitectura clara y código funcional para ejecutar en Visual Studio Code.
+
+El sistema debe gestionar una empresa de envíos llamada Envíos Rápidos GT.
+
+Requisitos principales del proyecto
+
+El sistema debe incluir:
+
+10 historias de usuario.
+API REST en C#.
+Base de datos SQLite.
+Pruebas unitarias con xUnit.
+README con instrucciones de instalación, ejecución y pruebas.
+Informe de uso de IA.
+
+Modelos requeridos
+
+Crear los siguientes modelos:
+
+Cliente
+
+Debe contener como mínimo:
+
+Id
+Nombre
+Telefono
+Direccion
+Nit
+FechaRegistro
+Envio
+
+Debe contener como mínimo:
+
+Id
+CodigoRastreo
+ClienteId
+Cliente
+Destinatario
+DireccionDestino
+PesoKg
+TarifaBase
+Descuento
+TotalPagar
+Estado
+IntentosEntrega
+FechaCreacion
+FechaActualizacion
+HistorialEstado
+
+Debe contener como mínimo:
+
+Id
+EnvioId
+Envio
+EstadoAnterior
+EstadoNuevo
+Comentario
+FechaCambio
+
+
+Estados permitidos del envío
+
+El flujo correcto de estados debe ser:
+
+Registrado -> EnTransito -> EnReparto -> Entregado
+                         -> Devuelto
+                         -> EnDevolucion -> Devuelto
+
+
+
+Reglas de negocio
+
+Implementar las siguientes reglas:
+
+El código de rastreo debe generarse automáticamente con el formato:
+ENV-YYYYMMDD-XXXX
+
+Ejemplo:
+
+ENV-20260613-0001
+Si el cliente tiene un NIT válido, se debe aplicar un 5% de descuento sobre la tarifa base.
+Cada cambio de estado debe guardar un registro en HistorialEstado.
+El envío puede tener máximo 3 intentos fallidos de entrega.
+Cuando un envío llega al tercer intento fallido, debe cambiar automáticamente a estado EnDevolucion.
+No se debe permitir cambiar el estado de un envío si ya está en Entregado o Devuelto.
+No se debe permitir crear envíos con peso menor o igual a cero.
+No se debe permitir registrar clientes sin nombre, teléfono o dirección.

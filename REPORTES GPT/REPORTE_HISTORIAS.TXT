@@ -1,0 +1,54 @@
+Actúa como analista QA y analista de sistemas. Necesito crear la sección de **Pruebas de Usuario** para un proyecto final de Análisis de Sistemas I.
+
+El proyecto se llama **Envíos Rápidos GT** y consiste en una API REST desarrollada en C# con ASP.NET Core, SQLite y pruebas unitarias con xUnit. El sistema permite registrar clientes, registrar envíos, calcular tarifas por peso, generar códigos de rastreo, actualizar estados, controlar intentos fallidos, guardar historial de cambios y generar un reporte de eficiencia.
+
+Quiero que me ayudes a elaborar un documento de pruebas de usuario que incluya:
+
+1. Objetivo de las pruebas de usuario.
+2. Alcance de las pruebas.
+3. Perfil de los usuarios que prueban el sistema.
+4. Escenarios de prueba.
+5. Casos de prueba en formato tabla.
+6. Datos de entrada utilizados.
+7. Resultado esperado.
+8. Resultado obtenido.
+9. Estado de la prueba: Aprobada / Fallida.
+10. Observaciones.
+11. Correcciones realizadas después de las pruebas.
+12. Reflexión final sobre la importancia de probar el sistema con usuarios.
+
+Los usuarios que probarán el sistema pueden ser:
+
+* Operador
+* Cliente
+* Repartidor
+* Administrador
+
+Los módulos que deben probarse son:
+
+* Registro de clientes.
+* Registro de envíos.
+* Cálculo automático de tarifa.
+* Aplicación de descuento por NIT válido.
+* Generación automática de código de rastreo.
+* Consulta de envío por código de rastreo.
+* Cambio de estado del envío.
+* Registro de intentos fallidos.
+* Cambio automático a EnDevolucion al tercer intento fallido.
+* Consulta de historial del envío.
+* Reporte de eficiencia.
+
+Las reglas de negocio que deben validarse son:
+
+* No permitir clientes sin nombre, teléfono o dirección.
+* No permitir envíos con peso menor o igual a cero.
+* Calcular tarifas según el peso.
+* Aplicar 5% de descuento si el NIT es válido.
+* Generar código con formato ENV-YYYYMMDD-XXXX.
+* Solo permitir cambios de estado válidos.
+* Guardar historial en cada cambio de estado.
+* No permitir más de 3 intentos fallidos.
+* Cambiar automáticamente a EnDevolucion al tercer intento fallido.
+* No permitir modificar envíos ya entregados o devueltos.
+
+Redacta el documento con lenguaje universitario, claro, natural y entendible. Quiero que parezca hecho por un estudiante, pero bien estructurado y profesional.
